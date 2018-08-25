@@ -4,10 +4,13 @@
 ## Weeks ##
 * W1 - 10/9
   * Course introduction.
-  * Ways of working and used tools.
+  * Development practices and used tools.
+    * Versioning control and Git.
+    * Build automation, folder organisation, IDE independence, and Gradle.
+    * Automated tests and Unit.
 
 * W2 - 17/9
-  * Phase 0.
+  * Phase 0 - ensuring the development environment is properly configured and the basic procedures are understood.
 
 * W3 - 24/9
   * Phase 1.
@@ -28,11 +31,11 @@
   * Phase 2.
 
 * W9 - 5/11
-  * Intermediate evaluations.
-
-* W10 - 12/11
   * Demonstrations.
   * Introduction to HTTP.
+
+* W10 - 12/11
+  * Intermediate evaluations.
   * Phase 3.
 
 * W11 - 19/11
@@ -43,6 +46,7 @@
 
 * W13 - 3/12
   * Introduction to dependency management.
+  * Introduction to the Heroku platform.
   * Phase 4.
 
 * W14 - 10/12
