@@ -26,8 +26,8 @@
 
 ## Localizações
 
-* Wiki global à unidade curricular: <https://github.com/isel-leic-ls/1718-2-common/wiki>
-* Repositório Git global à unidade curricular: <https://github.com/isel-leic-ls/1718-2-common>
+* Wiki global à unidade curricular: <https://github.com/isel-leic-ls/1819-1-common/wiki>
+* Repositório Git global à unidade curricular: <https://github.com/isel-leic-ls/1819-1-common>
 
 ## Git 
 
