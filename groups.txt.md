@@ -6,7 +6,7 @@
 * 6 iSW007 dleandro
 * 7 AlexandrePereiraMarques MigOliv CastroGiga
 * 8 theliso RBNDRT A43565
-* 9 Hugornda luisb239
+* 9 Hugornda luisb239 FredericaLeong
 * 10 gitAlexandre
 * 11 mganchas tiagomduarte
 * 12 costandre9293 Filipe3xF SimaoMata
