@@ -10,7 +10,7 @@ A **single** group member should perform the following steps:
   1. Set the common repo as `common`
      * `git remote add common https://github.com/isel-leic-ls/1819-1-common`
 1. Get the state of the common repo
-  * `git pull common master`
+  * `git pull --allow-unrelated-histories common master`
 1. Solve any conflict
 1. *Commit* any changes, if necessary
 1. Publish the state of the local repository to the group repository
