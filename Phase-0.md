@@ -30,6 +30,9 @@ A **single** group member should perform the following steps:
 1. Check, using the Gradle build script at the command line, that all the tests are executed with success
 1. Publish all the changes (if any) to the local and group repository
 
+## README.md
+
+1. Edit the `README.md` in the root folder with the names and numbers for the group members.
 
 ## Database configuration and connectivity test
 
@@ -37,13 +40,14 @@ A **single** group member should perform the following steps:
 1. Make a set of tests to check that your system can read (i.e. `SELECT`), update (i.e. `INSERT` and `UPDATE`) and delete (i.e. `DELETE`) over the previous table, using the JDBC interface.
   * Assign different tests to each member of the group
 1. Publish the changes to the group repo
+
+## Create tag
+
 1. Create a *tag* with the identifier 0.0.0 and publish it to the group repo
   * `git tag -a 0.0.0 -m "Version 0.0.0"` 
   * `git push origin 0.0.0`
   * Performed only once per group
 
-## README.md
 
-1. Edit the `README.md` in the root folder with the names and numbers for the group members.
 
   
