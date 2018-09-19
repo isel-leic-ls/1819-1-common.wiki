@@ -41,4 +41,9 @@ A **single** group member should perform the following steps:
   * `git tag -a 0.0.0 -m "Version 0.0.0"` 
   * `git push origin 0.0.0`
   * Performed only once per group
+
+## README.md
+
+1. Edit the `README.md` in the root folder with the names and numbers for the group members.
+
   
