@@ -56,7 +56,7 @@ For phase 1, the management application must support the following commands.
   This command returns the project identifier.
 
 * `GET /projects` - returns a list with all projects.
-This list can be sorted using the following parameters:  * 
+This list can be sorted using the following parameters:
   * `sort` - `creation-date`, `issue-count`, `open-issue-count`, `closed-issue-count`
   * `direction` - `asc`, or `desc`.  
 
