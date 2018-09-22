@@ -24,6 +24,8 @@ It is characterized by:
 A comment is characterized by a short text.
 A comment cannot be added to a closed issue.
 
+See [Mastering Issues](https://guides.github.com/features/issues/) for a more detailed introduction to the concept of issues.
+
 ## Management application
 
 On the first phase, the interaction with the information system is done via **commands** for a console application. 
