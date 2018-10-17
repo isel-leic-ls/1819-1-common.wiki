@@ -49,7 +49,7 @@ This repetition is stopped by the execution of a command with `EXIT` method.
 
 ###  Command changes ###
 
-* New command `POST /projects/{pid}/labels - adds a new label **usage** to the project identified by `pid`, given the following parameters:
+* New command `POST /projects/{pid}/labels` - adds a new label **usage** to the project identified by `pid`, given the following parameters:
   * `name` - the label name (e.g. `new-feature`).
   * `color` - the label color (e.g. `red`).
 
