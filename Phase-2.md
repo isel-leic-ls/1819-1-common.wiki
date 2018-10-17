@@ -77,4 +77,4 @@ The labels must belong to the project's allowed labels.
 
 ## Delivery date ##
 
-The phase 2 must be delivered until the end of week 8 (2 November), via the creation of a 0.2.0 tag on the GitHub repository.
+The phase 2 must be delivered until the end of week 8 (3 November), via the creation of a 0.2.0 tag on the GitHub repository.
