@@ -24,7 +24,7 @@ The name is separated from the value by the ':' character.
 An example is
 
 ~~~
-accept:text/plain|file-name:movies.txt
+accept:text/plain|file-name:projects.html
 ~~~
 
 ### Multiple visualisation formats ###
