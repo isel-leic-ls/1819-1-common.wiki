@@ -2,7 +2,7 @@
 
 * Phase 0 delivery - 22 September 2018.
 * Phase 1 delivery - 13 October 2018.
-* Phase 2 delivery - 2 November 2018.
+* Phase 2 delivery - 3 November 2018.
 * Phase 3 delivery - 1 December 2018.
 * Phase 4 delivery - 22 December 2018
 
