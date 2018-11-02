@@ -19,7 +19,7 @@
     * `text/plain` - output directly to the console
     * `text/html` - output to a file and view it with a browser
 1. Close one issue
-1. Try to add a comment to this issue
+1. Try to add a comment to that issue
 1. Add two comments to one of the issues and one to the other
 1. List all issues of project LS in text/plain:
     * sort by comments in ascending and descending order
