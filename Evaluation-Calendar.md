@@ -3,7 +3,6 @@
 ## Turno 1 - 4ª-feira, entre as 18:30 e as 20:00
 
 * Grupo 1 - todos os alunos
-* Grupo 2 - todos os alunos
 * Grupo 3 - todos os alunos
 * Grupo 4 - todos os alunos
 * Grupo 6 - todos os alunos
@@ -18,6 +17,7 @@
 
 ## Turno 3 - 5ª-feira, entre as 21:30 e as 23:00
 
+* Grupo 2 - todos os alunos
 * Grupo 11 - todos os alunos
 * Grupo 12 - todos os alunos
 * Grupo 13 - todos os alunos
