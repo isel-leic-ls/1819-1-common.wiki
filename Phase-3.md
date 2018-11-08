@@ -14,9 +14,7 @@ The response's contents must use the `text/plain`,  and `text/html`.
 
 ### Additional commands ###
 
-The application must support the additional commands:
-
-* `GET /users` lists all the users.
+The application must support the additional commands: 
 
 * The console application must also implement the additional `LISTEN /`, which starts the HTTP server. This command receives a `port` parameter containing the TCP port where the server should listen for requests.
 
