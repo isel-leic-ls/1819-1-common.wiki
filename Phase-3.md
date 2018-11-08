@@ -31,7 +31,7 @@ For instance, the document returned on a successful `GET` to `/projects/{pid}` m
 * All the representations must include a link to the root (home) representation.
 
 ![Link graph](https://docs.google.com/drawings/d/e/2PACX-1vTtKTsLxm8UQz9ygYvQfQXteUKRHR4jgcHur616OVcFkNuds1aTpIiOxmVBF0IhCrsYjaHc_ERTXSF9/pub?w=2191&h=1025)
-
+(Click [here](https://docs.google.com/drawings/d/e/2PACX-1vTtKTsLxm8UQz9ygYvQfQXteUKRHR4jgcHur616OVcFkNuds1aTpIiOxmVBF0IhCrsYjaHc_ERTXSF9/pub?w=2191&h=1025) for a bigger picture)
 ## Delivery
 
 This project phase must be delivery until December 1 (end of week 12), via the creation of a 0.3.0 tag on the GitHub repository.
