@@ -22,6 +22,14 @@ Some notes on using PostgreSQL and the `psql` command line interface.
   * `\q` exits the interactive shell.
 
 * SQL commands can be executed directly in the interactive shell, **ended with ';'**.
+
+# Docker
+
+* Run: `docker run --name some-postgres -e POSTGRES_PASSWORD=changeit -p 5432:5432/tcp -d postgres`.
+* List running containers: `docker ps`.
+* Stop container: `docker stop some-postgres`.
+* Remove container: `docker rm some-postgres`.
+
   
   
   
