@@ -3,13 +3,15 @@
 * Read [https://docs.gradle.org/current/userguide/introduction_dependency_management.html](https://docs.gradle.org/current/userguide/introduction_dependency_management.html) for an introduction to the subject.
 
 * Look into the example in [build.gradle](https://github.com/isel-leic-ls/1819-1-common/blob/master/build.gradle), namely
-  * The dependency repository definition
+
+The dependency repository definition
 ```
 repositories {
     mavenCentral()
 }
 ```
-  * The dependencies definition
+
+The dependencies definition
 ```
 dependencies {
     compile group: 'joda-time', name: 'joda-time', version: '2.10.1'
