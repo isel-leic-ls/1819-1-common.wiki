@@ -59,6 +59,10 @@ For instance:
 
 The `/projects/{pid}/search` must present a form accepting all the query options, instead of containing a list with all the expanded options.
 
+### Dependency management
+
+For this last phase, the project should stop relying on locally stored *vendor* JARs and use the Gradle supported [dependency management](dependency_management) system.
+
 ### Delivery
 
 The completed project must be delivery until December 22 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
