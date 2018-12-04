@@ -19,7 +19,8 @@ Some notes on using PostgreSQL and the `psql` command line interface.
   * `\l` lists all databases.
   * `\c` connects to a database.
   * `\d` lists all relations (e.g. tables).
-  * `\q` exits the interactive shell.
+  * `\i` executes a script.
+  * `\q` exits the interactive shell.  
 
 * SQL commands can be executed directly in the interactive shell, **ended with ';'**.
 
