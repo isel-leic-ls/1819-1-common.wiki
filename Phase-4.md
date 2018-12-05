@@ -65,4 +65,4 @@ For this last phase, the project should stop relying on locally stored *vendor* 
 
 ### Delivery
 
-The completed project must be delivery until December 22 (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
+The completed project must be delivery until January 5 ~~December 22~~ (end of week 15), via the creation of a 1.0.0 tag on the GitHub repository.
