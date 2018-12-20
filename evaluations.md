@@ -16,7 +16,7 @@
 ## Quinta-feira, dia 10 de Janeiro
 
 * 18:30 - 20:00: Indisponivel, Grupo 1.
-* 20:00 - 21:30: disponível, colocar número de grupo.
+* 20:00 - 21:30: grupo 5.
 * 21:30 - 23:00: disponível, grupo 7
 
 ## Terça-feira, dia 15 de Janeiro
