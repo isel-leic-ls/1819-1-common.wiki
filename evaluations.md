@@ -22,5 +22,5 @@
 ## Terça-feira, dia 15 de Janeiro
 
 * 18:30 - 20:00: G3
-* 20:00 - 21:30: disponível, colocar número de grupo.
+* 20:00 - 21:30: Grupo 4
 * 21:30 - 23:00: disponível, colocar número de grupo.
