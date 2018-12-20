@@ -9,7 +9,7 @@
 ## Quarta-feira, dia 9 de Janeiro
 
 * 09:30 - 11:00: disponível, colocar número de grupo.
-* 11:00 - 12:30: Grupo12 
+* 11:00 - 12:30: Grupo 12 
 * 13:30 - 15:00: Grupo 9
 * 15:00 - 16:30: Grupo 8
 
