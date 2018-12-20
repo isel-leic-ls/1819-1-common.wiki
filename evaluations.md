@@ -10,8 +10,8 @@
 
 * 09:30 - 11:00: disponível, colocar número de grupo.
 * 11:00 - 12:30: disponível, colocar número de grupo.
-* 13:30 - 15:00: disponível, colocar número de grupo.
-* 15:00 - 16:30: G8
+* 13:30 - 15:00: Grupo 9
+* 15:00 - 16:30: disponível, colocar número de grupo.
 
 ## Quinta-feira, dia 10 de Janeiro
 
