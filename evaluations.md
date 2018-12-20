@@ -4,7 +4,7 @@
 
 * 18:30 - 20:00: disponível, colocar número de grupo.
 * 20:00 - 21:30: disponível, Grupo 02.
-* 21:30 - 23:00: disponível, colocar número de grupo.
+* 21:30 - 23:00: disponível, Grupo 11.
 
 ## Quarta-feira, dia 9 de Janeiro
 
