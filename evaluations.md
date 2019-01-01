@@ -2,7 +2,7 @@
 
 ## Terça-feira, dia 8 de Janeiro
 
-* 18:30 - 20:00: disponível, colocar número de grupo.
+* 18:30 - 20:00: grupo 13.
 * 20:00 - 21:30: grupo 2.
 * 21:30 - 23:00: grupo 11.
 
