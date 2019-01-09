@@ -8,13 +8,13 @@
 
 ## Quarta-feira, dia 9 de Janeiro
 
-* 11:00 - 12:30: grupo 14.
+* ~~11:00 - 12:30: grupo 14~~.
 * 13:30 - 15:00: grupo 9.
 * 15:00 - 16:30: grupo 8.
 
 ## Quinta-feira, dia 10 de Janeiro
 
-* ~~17:00 - 18:30: grupo 14~~.
+* 17:00 - 18:30: grupo 14.
 * 18:30 - 20:00: grupo 1.
 * 20:00 - 21:30: grupo 5.
 * 21:30 - 23:00: grupo 7.
