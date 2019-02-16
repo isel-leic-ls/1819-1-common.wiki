@@ -16,18 +16,16 @@
 ## Requisitos
 
 * [JDK 8](http://java.sun.com/javase/downloads/)
-* [JUnit 4.8 (ou mais recente)](http://junit.org/) 
- * Também disponível nas pastas de trabalho em `<repo>/vendor/test/junit-4.8.1.jar` 
-* [IntelliJ IDEA](http://www.jetbrains.com/idea/download/)
- * Licença para uso académico disponível a pedido
-* [GitExtensions](https://code.google.com/p/gitextensions/)
-  * Instalar a versão "...SetupComplete..."
-  * Esta ferramenta também instala o Git e KDiff3
+* [IntelliJ IDEA Community Edition](http://www.jetbrains.com/idea/download/)
+* [Git](https://git-scm.com/)
+  * Interface gráfica recomendada - [GitExtensions](https://code.google.com/p/gitextensions/)
+    * Instalar a versão "...SetupComplete..."
+    * Esta ferramenta também instala o Git e KDiff3
 
 ## Localizações
 
-* Wiki global à unidade curricular: <https://github.com/isel-leic-ls/1819-1-common/wiki>
-* Repositório Git global à unidade curricular: <https://github.com/isel-leic-ls/1819-1-common>
+* Wiki global à unidade curricular: <https://github.com/isel-leic-ls/1819-2-common/wiki>
+* Repositório Git global à unidade curricular: <https://github.com/isel-leic-ls/1819-2-common>
 
 ## Git 
 
@@ -38,9 +36,9 @@ Os sistemas de controlo de versões, tal como o [Git](http://git-scm.com/), têm
 
 Adicionalmente, os sistemas de controlo de versão distribuídos, tais como o Git têm como vantagem adicional:
 
-* Suportar diferentes pontos de armazenamento 
-* Não existir um ponto único de falha 
-* Funcionar sem rede
+* Suportar diferentes pontos de armazenamento.
+* Não existir um ponto único de falha .
+* Funcionar sem rede.
 
 As vantagens da utilização destes sistemas são:
 
@@ -48,26 +46,11 @@ As vantagens da utilização destes sistemas são:
 * Manter todo o historial da evolução do projecto.
 * Criar e gerir ramos de desenvolvimento paralelo.
 
-Os conceitos fundamentais do Git são:
-
-* Os **repositórios** - pontos onde são armazenados os ficheiros e o seu historial. Estes repositórios são geridos pelo Git e estão tipicamente associados a um URL.
-* O **repositório local**, na máquina do utilizador, e **o(s) repositório(s) remoto(s)** para partilha de ficheiros entre utilizadores 
-* As cópias locais de ficheiros, localizadas no computadores de desenvolvimento, onde os ficheiros são criados e editados. A gestão destas cópias locais e a comunicação com o repositório é realizada por aplicações designadas de clientes Git.
-* O conjunto de **comandos** para transferência e sincronização de informação entre o repositório e as cópias locais.
-
-Os comandos fundamentais do Git são:
-
-* `clone` - criação dum repositório local a partir de repositório remoto. Nesta operação é necessário indicar o URL do repositório remoto e a localização, no sistema de ficheiros local, onde é colocado o repositório local. Note que o repositório local é completamente funcional para execução de comandos Git.
-* `add` - Adiciona ficheiros editados a índice .
-* `commit` - actualização do repositório local com a informação que está no índice.
-* `push` - actualiza um repositório remoto com o estado do repositório local.
-* `pull` - actualiza o repositório local com o estado do repositório remoto.
-
 Aconselha-se a leitura do livro [Pro Git](http://git-scm.com/book/en/v2), nomeadamente os dois primeiros capítulos.
 
 ## Gradle
 
-O [Gradle](https://gradle.org/) é uma ferramenta para a automatização dos processos associados à construção de software, tais como: compilação, execução de testes, criação de arquivos ".jar" e a geração de documentação a partir dos ficheiros fonte. Esta ferramenta é constituída por uma biblioteca Java e um script a para execução na linha de comando ("gradlew.bat").
+O [Gradle](https://gradle.org/) é uma ferramenta para a automatização dos processos associados à construção de software, tais como: compilação, execução de testes, criação de arquivos ".jar" e a geração de documentação a partir dos ficheiros fonte. Esta ferramenta é constituída por uma biblioteca Java e um script para execução na linha de comando ("gradlew.bat").
 
 As tarefas automatizadas pelo Gradle são descritas em ficheiros `.gradle`, designados de _configuration scripts_, e tipicamente com o nome "build.gradle".
 
